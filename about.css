@@ -1,0 +1,11 @@
+* {
+    margin: -1px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
